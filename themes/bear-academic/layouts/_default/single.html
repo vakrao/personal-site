@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="prose">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ if or (eq .Section "writing") (eq .Section "notes") }}
+      <p class="item-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ if .Draft }} · Editorial draft{{ end }}</p>
+    {{ end }}
+  </header>
+  {{ .Content }}
+  {{ if or (eq .Section "writing") (eq .Section "notes") }}
+    {{ with .CurrentSection }}<p class="back-link"><a href="{{ .RelPermalink }}">Back to {{ .Title }}</a></p>{{ end }}
+  {{ end }}
+</article>
+{{ end }}

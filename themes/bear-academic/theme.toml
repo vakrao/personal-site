@@ -1,0 +1,3 @@
+name = 'Bear Academic'
+description = 'An independent, Bear Blog-inspired minimal theme for research and writing.'
+min_version = '0.128.0'

@@ -1,0 +1,10 @@
+{{ if . }}
+<ul class="post-list">
+  {{ range . }}
+  <li>
+    <div><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if .Draft }} <span class="draft">(Draft)</span>{{ end }}</div>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+  </li>
+  {{ end }}
+</ul>
+{{ else }}<p class="muted">Nothing published here yet.</p>{{ end }}

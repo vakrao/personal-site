@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $portrait := resources.Get "images/portrait.jpg" }}
+<div class="home-intro{{ with $portrait }} has-portrait{{ end }}">
+  <div class="intro">{{ .Content }}</div>
+  {{ with $portrait }}
+    {{ $image := .Resize "480x" }}
+    <img class="home-portrait" src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ site.Params.portraitAlt | default (printf "Portrait of %s" site.Title) }}" decoding="async">
+  {{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,13 @@
+baseURL = 'https://example.org/' # Replace with your actual site URL before publishing.
+languageCode = 'en-us'
+title = 'Varun K. Rao'
+theme = 'bear-academic'
+enableRobotsTXT = true
+disableKinds = ["rss"]
+[params]
+  description = 'Research in computational epidemiology, network science, and infectious disease dynamics.'
+  email = "varun.rao@colostate.edu"
+  github = 'https://github.com/vakrao'
+  scholar = "https://scholar.google.com/citations?user=To5DhSwAAAAJ&hl=en&oi=ao"
+[markup.goldmark.renderer]
+  unsafe = false

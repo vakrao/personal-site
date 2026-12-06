@@ -1,0 +1,27 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<div class="publication-list">
+  {{ $entries := sort site.Data.publications "year" "desc" }}
+{{ range slice (dict "type" "journal" "title" "Journal articles") (dict "type" "chapter" "title" "Book chapters") }}
+    {{ $group := . }}
+    <section class="publication-group" aria-labelledby="pub-{{ .type }}">
+      <h2 id="pub-{{ .type }}">{{ .title }}</h2>
+      {{ $hasEntries := false }}
+      {{ range $entries }}
+        {{ if eq (.type | default "journal") $group.type }}
+          {{ $hasEntries = true }}
+          <article class="research-item">
+            <h3>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+            <p class="item-meta">{{ with .year }}{{ . }} · {{ end }}{{ .venue }}</p>
+            <p class="authors">{{ .authors | markdownify }}</p>
+            {{ with .detail }}<p class="item-meta">{{ . }}</p>{{ end }}
+            {{ if or .preprint .code }}<p class="resource-links">{{ with .preprint }}<a href="{{ . }}">Preprint</a>{{ end }}{{ if and .preprint .code }} · {{ end }}{{ with .code }}<a href="{{ . }}">Code</a>{{ end }}</p>{{ end }}
+          </article>
+        {{ end }}
+      {{ end }}
+      {{ if not $hasEntries }}<p class="item-meta">None listed yet.</p>{{ end }}
+    </section>
+  {{ end }}
+</div>
+{{ end }}

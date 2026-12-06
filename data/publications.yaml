@@ -1,0 +1,38 @@
+- type: chapter
+  year: 2026
+  title: Optimal Strategies to Contain and Prevent the Spread of Diseases in Group‐structured Populations
+  authors: "**Varun K. Rao**, Siddharth Patwardhan, and Filippo Radicchi"
+  venue: Resilient Complex Adaptive Systems Modeling, Simulation, Visualization and Engineering Approaches
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1002/9781394326303.ch18
+  preprint: https://arxiv.org/abs/2611.01341
+- year: 2026
+  venue: Journal of the Royal Society Interface
+  title: Modelling plant disease spread via high-resolution human mobility networks
+  authors: "**Varun K. Rao**, Ryan Higgs, Hautahi Kingi, Filippo Radicchi, Santo Fortunato, and Maria Litvinova"
+  detail: '23 (243), 20260213'
+  url: https://doi.org/10.1098/rsif.2026.0213
+  preprint: https://arxiv.org/abs/2602.21491
+  code: https://github.com/vakrao/net_plant_spread
+  summary: A data-driven metapopulation model connecting agricultural worker mobility to pathogen transmission in New Zealand.
+- year: 2024
+  venue: Journal of Medical Internet Research
+  title: 'Digital Epidemiology of Prescription Drug References on X (Formerly Twitter): Neural Network Topic Modeling and Sentiment Analysis'
+  authors: "**Varun K. Rao**, Danny Valdez, Rasika Muralidharan, Jon Agley, Kate S. Eddens, Aravind Dendukuri, Vandana Panth, and Maria A. Parker"
+  detail: '26, e57885'
+  url: https://www.jmir.org/2024/1/e57885
+  summary: Neural topic modeling and sentiment analysis of online conversations about prescription drugs.
+- year: 2023
+  venue: Physical Review X
+  title: Epidemic Spreading in Group-Structured Populations
+  authors: "Siddharth Patwardhan and **Varun K. Rao** (equal contribution), Santo Fortunato, and Filippo Radicchi"
+  detail: '13, 041054'
+  url: https://doi.org/10.1103/PhysRevX.13.041054
+  preprint: https://arxiv.org/abs/2306.04733
+  summary: How correlations between social group memberships influence outbreak severity and immunization outcomes.
+- year: 2023
+  venue: Journal of Medical Internet Research
+  title: 'Results and Methodological Implications of the Digital Epidemiology of Prescription Drug References Among Twitter Users: Latent Dirichlet Allocation (LDA) Analyses'
+  authors: "Maria A. Parker, Danny Valdez, **Varun K. Rao**, Katherine S. Eddens, and Jon Agley"
+  detail: '25, e48405'
+  url: https://www.jmir.org/2023/1/e48405
+  summary: An examination of topic modeling methods for studying prescription drug references on social media.

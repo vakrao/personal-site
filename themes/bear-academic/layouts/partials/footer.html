@@ -1,0 +1,8 @@
+<footer class="site-footer">
+  <div class="footer-links">
+    {{ with site.Params.github }}<a href="{{ . }}">GitHub</a>{{ end }}
+    {{ with site.Params.email }}<a href="mailto:{{ . }}">Email</a>{{ end }}
+    {{ with site.Params.scholar }}<a href="{{ . }}">Google Scholar</a>{{ end }}
+    {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+  </div>
+</footer>
