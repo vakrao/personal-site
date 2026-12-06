@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/' # Replace with your actual site URL before publishing.
+baseURL = 'https://vkrao.github.io.org/' # Replace with your actual site URL before publishing.
 languageCode = 'en-us'
 title = 'Varun K. Rao'
 theme = 'bear-academic'
